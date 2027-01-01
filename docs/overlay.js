@@ -477,8 +477,8 @@
     var q = function (k) { return getParameterByName(k) || ''; };
     var T = { h: 'home', a: 'away' }, now = Date.now(), p = q('p');
     offset = 0; measured = true;   // время только местное
-    var d = F.defaults({ homeName: q('hn') || 'Строители', homeColor: '#f28c28', awayName: q('an') || 'Восток', awayColor: '#d8241a' });
-    d.home.city = 'г. Арсеньев'; d.away.city = 'п. Пограничный';
+    var d = F.defaults({ homeName: q('hn') || 'Комета', homeColor: '#f28c28', awayName: q('an') || 'Метеор', awayColor: '#d8241a' });
+    d.home.city = 'г. Спортград'; d.away.city = 'г. Мячинск';
     if (q('logo') !== '0') ['home', 'away'].forEach(function (k) {
       d[k].logo = 'demo-' + k;
       fsLogo.set(d[k].logo, 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 100 100">' +
@@ -486,7 +486,7 @@
     });
     ['layout', 'theme', 'names'].forEach(function (k) { if (q(k)) d.cfg[k] = q(k); });
     if (SPLASHES.indexOf(q('bg')) >= 0) d.cfg.splash_bg = q('bg');
-    d.cfg.when = '8 января, 09:00'; d.cfg.place = 'Арсеньев, игровой зал СШ «Юность»';
+    d.cfg.when = '15 января, 12:00'; d.cfg.place = 'Спортград, спортзал «Старт»';
     d.cfg.tournament = 'Зимний кубок по мини-футболу'; d.cfg.stage = 'групповой этап';
 
     if (F.periodLabel(p)) {
